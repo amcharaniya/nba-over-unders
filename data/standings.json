@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T18:59:44+00:00",
+ "updatedAt": "2026-12-06T18:57:30+00:00",
  "source": "https://www.basketball-reference.com/leagues/NBA_2027_standings.html",
  "teams": {
   "PHI": {
@@ -10,15 +10,15 @@
    "w": 14,
    "l": 7
   },
-  "DET": {
-   "w": 14,
-   "l": 7
+  "BOS": {
+   "w": 15,
+   "l": 8
   },
   "ATL": {
    "w": 14,
    "l": 8
   },
-  "BOS": {
+  "DET": {
    "w": 14,
    "l": 8
   },
@@ -78,11 +78,11 @@
    "w": 17,
    "l": 6
   },
-  "POR": {
-   "w": 15,
-   "l": 7
-  },
   "MEM": {
+   "w": 16,
+   "l": 8
+  },
+  "POR": {
    "w": 15,
    "l": 8
   },
